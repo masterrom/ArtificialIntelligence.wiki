@@ -1,7 +1,7 @@
 Meaning of Vanilla
 • In machine learning, it means a standard unmodified version of something
 
-Double Q Network:
+Double Deep Q Network(DDQN):
 * Good introduction: https://mc.ai/introduction-to-double-deep-q-learning-ddqn/
 
 
