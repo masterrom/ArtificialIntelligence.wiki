@@ -3,6 +3,7 @@ Meaning of Vanilla
 
 Double Deep Q Network(DDQN):
 * Good introduction: https://mc.ai/introduction-to-double-deep-q-learning-ddqn/
+* https://www.freecodecamp.org/news/improvements-in-deep-q-learning-dueling-double-dqn-prioritized-experience-replay-and-fixed-58b130cc5682/
 
 
 
